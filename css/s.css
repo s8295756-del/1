@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Noto+Sans+Khmer:wght@100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+body{
+    background-color: aquamarine;
+     font-family: "Noto Sans Khmer", sans-serif;
+
+     font-size: 20px;
+     color: rgba(250, 128, 128, 0.662);
+     -webkit-text-stroke: 0.5px rgb(38, 0, 255);
+     background-image: url("../images/moroccan-flower.png");
+     background-repeat: repeat;
+}
+
+h2{
+    border: 1px solid black;
+    border-bottom: 1px solid black;
+    width: 30%;
+}
+
+p{
+    background-color:greenyellow ;
+}
+
+P:nth-child(2n+1) {
+    background-color: brown;
+
+}
+
+#12345{
+    width: 500px;
+    height: 300px;
+}
+
+.p_with_flame{
+    border: 1px solid pink
+}
+
+img:hover{
+    height:1000px !important;
+    width:1000px !important;
+
+}
+
+p:hover{
+    background-color: beige;
+}
